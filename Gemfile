@@ -2,22 +2,24 @@
 
 source "https://rubygems.org"
 
-gem "hanami", "~> 2.3.0"
-gem "hanami-assets", "~> 2.3.0"
-gem "hanami-controller", "~> 2.3.0"
-gem "hanami-db", "~> 2.3.0"
-gem "hanami-router", "~> 2.3.0"
-gem "hanami-validations", "~> 2.3.0"
-gem "hanami-view", "~> 2.3.0"
+gem "hanami", github: "hanami/hanami", branch: "extend-in-app-view-contexts-only"
+gem "hanami-cli", github: "hanami/hanami-cli", branch: "main"
+
+gem "hanami-action", github: "hanami/hanami-action", branch: "main"
+gem "hanami-assets", github: "hanami/hanami-assets", branch: "main"
+gem "hanami-db", github: "hanami/hanami-db", branch: "main"
+gem "hanami-router", github: "hanami/hanami-router", branch: "main"
+gem "hanami-view", github: "hanami/hanami-view", branch: "main"
 
 gem "dry-types", "~> 1.7"
 gem "dry-operation", ">= 1.0.1"
+gem "dry-validation"
 gem "puma"
 gem "rake"
 gem "sqlite3"
 
 group :development do
-  gem "hanami-webconsole", "~> 2.3.0"
+  gem "hanami-webconsole", github: "hanami/hanami-webconsole", branch: "main"
 end
 
 group :development, :test do
@@ -25,11 +27,11 @@ group :development, :test do
 end
 
 group :cli, :development do
-  gem "hanami-reloader", "~> 2.3.0"
+  gem "hanami-reloader", github: "hanami/hanami-reloader", branch: "main"
 end
 
 group :cli, :development, :test do
-  gem "hanami-rspec", "~> 2.3.0"
+  gem "hanami-rspec", github: "hanami/hanami-rspec", branch: "main"
 end
 
 group :test do

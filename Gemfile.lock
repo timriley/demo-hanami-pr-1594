@@ -1,3 +1,121 @@
+GIT
+  remote: https://github.com/hanami/hanami-action.git
+  revision: df365b57b02240b9b7645e86215a19458aab55d2
+  branch: main
+  specs:
+    hanami-action (3.0.0)
+      dry-configurable (~> 1.0, < 2)
+      dry-core (~> 1.0)
+      hanami-utils (~> 2.3.0)
+      rack (>= 2.2.16)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-assets.git
+  revision: 5097b0dc37f5ea564810b71e0235b34a3f775323
+  branch: main
+  specs:
+    hanami-assets (2.3.0)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-cli.git
+  revision: b36827f73a3de4cdc639b0cb80218af346bac407
+  branch: main
+  specs:
+    hanami-cli (2.3.5)
+      bundler (>= 2.1)
+      dry-cli (~> 1.0, >= 1.4.0)
+      dry-files (~> 1.0, >= 1.0.2)
+      dry-inflector (~> 1.0)
+      irb
+      rackup
+      rake (~> 13.0)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-db.git
+  revision: 44a406dafb8e1e2bf4426ba571e0de38304ece28
+  branch: main
+  specs:
+    hanami-db (2.3.0)
+      rom (~> 5.4, >= 5.4.1)
+      rom-sql (~> 3.7)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-reloader.git
+  revision: ccc3986625e13ce1a90998e2929e51b900fa706d
+  branch: main
+  specs:
+    hanami-reloader (2.3.0)
+      guard (~> 2.19)
+      guard-puma (~> 0.8)
+      hanami-cli (~> 2.3.0)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-router.git
+  revision: 14f8d489e8622901be9f5310f4e45017c52877cf
+  branch: main
+  specs:
+    hanami-router (2.3.1)
+      csv (~> 3.3)
+      mustermann (~> 3.1)
+      rack (>= 2.2.16)
+
+GIT
+  remote: https://github.com/hanami/hanami-rspec.git
+  revision: 5c33ab85768428ce921712533a2244dea79a633c
+  branch: main
+  specs:
+    hanami-rspec (2.3.1)
+      hanami-cli (~> 2.3.0)
+      rake (~> 13.0)
+      rspec (~> 3.12)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-view.git
+  revision: 46d35b45a335ccef5e0e1e37c60df129904b9f4d
+  branch: main
+  specs:
+    hanami-view (2.3.1)
+      dry-configurable (~> 1.4)
+      dry-core (~> 1.0)
+      dry-inflector (~> 1.0, < 2)
+      temple (~> 0.10.0, >= 0.10.2)
+      tilt (~> 2.3)
+      zeitwerk (~> 2.6)
+
+GIT
+  remote: https://github.com/hanami/hanami-webconsole.git
+  revision: b7f69f619a4e0dc4477975d93470393a196973ae
+  branch: main
+  specs:
+    hanami-webconsole (2.3.1)
+      better_errors (~> 2.10, >= 2.10.1)
+      binding_of_caller (~> 2.0)
+
+GIT
+  remote: https://github.com/hanami/hanami.git
+  revision: 653790ab684e52013dd8064fc5accb752cd9dc2a
+  branch: extend-in-app-view-contexts-only
+  specs:
+    hanami (2.3.2)
+      bundler (>= 2.0)
+      dry-configurable (~> 1.0, >= 1.2.0, < 2)
+      dry-core (~> 1.0, < 2)
+      dry-inflector (~> 1.0, >= 1.1.0, < 2)
+      dry-logger (~> 1.2, < 2)
+      dry-monitor (~> 1.0, >= 1.0.1, < 2)
+      dry-system (~> 1.1)
+      hanami-cli (>= 2.3.1)
+      hanami-utils (>= 2.3.0)
+      json (>= 2.7.2)
+      rack-session
+      zeitwerk (~> 2.6)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -9,7 +127,7 @@ GEM
       rack (>= 0.9.0)
       rouge (>= 1.0.0)
     bigdecimal (3.3.1)
-    binding_of_caller (1.0.1)
+    binding_of_caller (2.0.0)
       debug_inspector (>= 1.2.0)
     capybara (3.40.0)
       addressable
@@ -129,73 +247,11 @@ GEM
       guard (~> 2.14)
       guard-compat (~> 1.2)
       puma (>= 4.0, < 8)
-    hanami (2.3.2)
-      bundler (>= 2.0)
-      dry-configurable (~> 1.0, >= 1.2.0, < 2)
-      dry-core (~> 1.0, < 2)
-      dry-inflector (~> 1.0, >= 1.1.0, < 2)
-      dry-logger (~> 1.2, < 2)
-      dry-monitor (~> 1.0, >= 1.0.1, < 2)
-      dry-system (~> 1.1)
-      hanami-cli (>= 2.3.1)
-      hanami-utils (>= 2.3.0)
-      json (>= 2.7.2)
-      rack-session
-      zeitwerk (~> 2.6)
-    hanami-assets (2.3.0)
-      zeitwerk (~> 2.6)
-    hanami-cli (2.3.5)
-      bundler (>= 2.1)
-      dry-cli (~> 1.0, >= 1.1.0)
-      dry-files (~> 1.0, >= 1.0.2)
-      dry-inflector (~> 1.0)
-      irb
-      rackup
-      rake (~> 13.0)
-      zeitwerk (~> 2.6)
-    hanami-controller (2.3.1)
-      dry-configurable (~> 1.0, < 2)
-      dry-core (~> 1.0)
-      hanami-utils (~> 2.3.0)
-      rack (>= 2.1)
-      zeitwerk (~> 2.6)
-    hanami-db (2.3.0)
-      rom (~> 5.4, >= 5.4.1)
-      rom-sql (~> 3.7)
-      zeitwerk (~> 2.6)
-    hanami-reloader (2.3.0)
-      guard (~> 2.19)
-      guard-puma (~> 0.8)
-      hanami-cli (~> 2.3.0)
-      zeitwerk (~> 2.6)
-    hanami-router (2.3.1)
-      csv (~> 3.3)
-      mustermann (~> 3.0)
-      mustermann-contrib (~> 3.0)
-      rack (>= 2.2.16)
-    hanami-rspec (2.3.1)
-      hanami-cli (~> 2.3.0)
-      rake (~> 13.0)
-      rspec (~> 3.12)
-      zeitwerk (~> 2.6)
     hanami-utils (2.3.0)
       bigdecimal (~> 3.1)
       concurrent-ruby (~> 1.0)
       dry-core (~> 1.0, < 2)
       dry-transformer (~> 1.0, < 2)
-    hanami-validations (2.3.0)
-      dry-validation (>= 1.10, < 2)
-    hanami-view (2.3.1)
-      dry-configurable (~> 1.0)
-      dry-core (~> 1.0)
-      dry-inflector (~> 1.0, < 2)
-      temple (~> 0.10.0, >= 0.10.2)
-      tilt (~> 2.3)
-      zeitwerk (~> 2.6)
-    hanami-webconsole (2.3.1)
-      better_errors (~> 2.10, >= 2.10.1)
-      binding_of_caller (~> 1.0)
-    hansi (0.2.1)
     ice_nine (0.11.2)
     io-console (0.8.2)
     irb (1.18.0)
@@ -215,9 +271,6 @@ GEM
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     mustermann (3.1.1)
-    mustermann-contrib (3.1.1)
-      hansi (~> 0.2.0)
-      mustermann (= 3.1.1)
     nenv (0.3.0)
     nio4r (2.7.5)
     nokogiri (1.19.3)
@@ -357,16 +410,17 @@ DEPENDENCIES
   dotenv
   dry-operation (>= 1.0.1)
   dry-types (~> 1.7)
-  hanami (~> 2.3.0)
-  hanami-assets (~> 2.3.0)
-  hanami-controller (~> 2.3.0)
-  hanami-db (~> 2.3.0)
-  hanami-reloader (~> 2.3.0)
-  hanami-router (~> 2.3.0)
-  hanami-rspec (~> 2.3.0)
-  hanami-validations (~> 2.3.0)
-  hanami-view (~> 2.3.0)
-  hanami-webconsole (~> 2.3.0)
+  dry-validation
+  hanami!
+  hanami-action!
+  hanami-assets!
+  hanami-cli!
+  hanami-db!
+  hanami-reloader!
+  hanami-router!
+  hanami-rspec!
+  hanami-view!
+  hanami-webconsole!
   puma
   rack-test
   rake
