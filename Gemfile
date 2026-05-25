@@ -11,6 +11,7 @@ gem "hanami-db", github: "hanami/hanami-db", branch: "main"
 gem "hanami-router", github: "hanami/hanami-router", branch: "main"
 gem "hanami-view", github: "hanami/hanami-view", branch: "main"
 
+gem "cogger"
 gem "dry-types", "~> 1.7"
 gem "dry-operation", ">= 1.0.1"
 gem "dry-validation"
