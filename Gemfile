@@ -25,6 +25,7 @@ end
 
 group :development, :test do
   gem "dotenv"
+  gem "rouge" # For syntax highlighting SQL logs with default (Dry Logger) logger
 end
 
 group :cli, :development do

@@ -436,6 +436,7 @@ DEPENDENCIES
   puma
   rack-test
   rake
+  rouge
   sqlite3
 
 BUNDLED WITH
